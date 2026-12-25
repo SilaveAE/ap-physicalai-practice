@@ -1,0 +1,6 @@
+run,changed,num_envs,max_iters,seed,reward_last,reward_mean_last10,train_min,SR_10ep,eval_return_mean,final_dist_mean,ckpt,reward_norm
+01_baseline,baseline (defaults),4096,1001,1,1411.625,1441.853,61.4,1.0,1478.661,0.0054,logs/01_baseline/model_1000.pt,0.7659
+02_envs_2048,NUM_ENVS 4096 -> 2048,2048,1001,1,1443.265,1445.793,35.0,1.0,1464.879,0.0069,logs/02_envs_2048/model_1000.pt,0.768
+03_box_target_x2,box_target scale 8 -> 16,4096,1001,1,2070.22,2166.294,4.1,1.0,2161.468,0.0056,logs/03_box_target_x2/model_1001.pt,0.7028
+04_qpos_x5,robot_target_qpos 0.3 -> 1.5,4096,1001,1,1506.699,1520.652,62.1,1.0,1543.789,0.005,logs/04_qpos_x5/model_1000.pt,0.7373
+05_std_0.5,INIT_NOISE_STD 1.0 -> 0.5,4096,1001,1,1412.868,1440.973,62.2,1.0,1481.222,0.0056,logs/05_std_0.5/model_1000.pt,0.7655
